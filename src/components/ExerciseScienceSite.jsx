@@ -261,8 +261,8 @@ export default function ExerciseScienceSite() {
             <div className="hero-graphic">
               <img
                 className="hero-image"
-                src={assetUrl("human performance.png")}
-                alt="Zeroed In Human Performance: tactical operator with strength, resilience, focus, and purpose branding"
+                src={assetUrl("human-performance-emblem.png")}
+                alt="Zeroed In Human Performance emblem with sports science monitors, training equipment, research books, and four focus areas"
                 width="1254"
                 height="1254"
                 fetchPriority="high"
