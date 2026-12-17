@@ -73,8 +73,9 @@ img {
 .nav-contact span { margin-left: 18px; }
 .hero-inner { width: min(1180px, calc(100% - 40px)); margin: auto; padding: 36px 0 24px; text-align: center; }
 .hero-stage { display: grid; grid-template-columns: 1fr minmax(0, 460px) 1fr; gap: 44px; align-items: center; margin: 0 auto 28px; }
-.hero-graphic { border-radius: 50%; box-shadow: 0 0 80px #acb7680d, 0 24px 70px #0008; }
-.hero-image { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 50%; }
+.hero-graphic { border-radius: 50%; box-shadow: 0 0 80px #acb7680d; }
+/* Align the clip and center to the emblem's actual gold outline, not the PNG canvas. */
+.hero-image { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; clip-path: ellipse(49.1% 50% at 49.4% 49.75%); transform: translate(0.6%, 0.25%); }
 .hero-side { text-align: left; padding-left: 22px; border-left: 1px solid #8d956145; }
 .hero-side-right { justify-self: end; }
 .hero-side .side-kicker { color: #a5ad7a; text-transform: uppercase; font-size: 9px; font-weight: 700; letter-spacing: .22em; margin: 0 0 15px; }
